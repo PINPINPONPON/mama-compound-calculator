@@ -131,7 +131,7 @@ tr.maturity td{font-weight:700;border-top:2px double var(--ink);}
   <div class="cover">
     <div class="bank">利 滾 利 專 戶</div>
     <h1>複利存摺計算機</h1>
-    <div class="note">起存日 民國 115/6/10 ・ 本金 NT$1,000,000<br>每月 10 日計息一次，利息滾入本金（月複利）。</div>
+    <div class="note">起存日 民國 115/6/10 ・ 本金 NT$1,500,000<br>每月 10 日計息一次，利息滾入本金（月複利）。</div>
   </div>
 
   <div class="page">
@@ -160,15 +160,15 @@ tr.maturity td{font-weight:700;border-top:2px double var(--ink);}
       <div class="stamp">複利<br>專戶</div>
       <div class="tag">帳 上 結 餘</div>
       <div class="rocdate" id="outDate">民國 115/6/10（起存日）</div>
-      <div class="amt"><small>NT$</small><span id="outBal">1,000,000</span></div>
+      <div class="amt"><small>NT$</small><span id="outBal">1,500,000</span></div>
       <div class="grow" id="outGrow">第一次計息日為 115/7/10</div>
     </div>
 
     <div class="summary">
       <div class="srow"><span>已計息次數</span><b id="outN">0 次</b></div>
       <div class="srow"><span>累計利息</span><b class="gold" id="outInt">NT$0</b></div>
-      <div class="srow"><span>下次計息日</span><b id="outNext">115/7/10（+3,000）</b></div>
-      <div class="srow"><span>六年到期結餘</span><b id="outFinal">NT$1,240,703</b></div>
+      <div class="srow"><span>下次計息日</span><b id="outNext">115/7/10（+4,500）</b></div>
+      <div class="srow"><span>六年到期結餘</span><b id="outFinal">NT$1,861,052</b></div>
     </div>
 
     <div class="ledger">
@@ -184,8 +184,8 @@ tr.maturity td{font-weight:700;border-top:2px double var(--ink);}
     <div class="foot">
       ※ 每月 10 日計息：結餘 ×（3.6% ÷ 12），四捨五入至整數元後滾入。<br>
       ※ 查詢日期未滿下一個 10 日者，以最近一次計息後結餘顯示。<br>
-      ※ 滿期 121/6/10 本利和 NT$1,240,703，實際給付以雙方契約為準。<br>
-      ※ 121/6/10 之後為續存試算：滿十年（125/6/10）本利和 NT$1,432,563。
+      ※ 滿期 121/6/10 本利和 NT$1,861,052，實際給付以雙方契約為準。<br>
+      ※ 121/6/10 之後為續存試算：滿十年（125/6/10）本利和 NT$2,148,834。
     </div>
   </div>
 </div>
@@ -205,7 +205,7 @@ tr.maturity td{font-weight:700;border-top:2px double var(--ink);}
     return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd;
   }
 
-  var P=1000000, N=120, schedule=[], bal=P;
+  var P=1500000, N=120, schedule=[], bal=P;
   for(var k=1;k<=N;k++){
     var i=Math.round(bal*0.003);
     bal+=i;
